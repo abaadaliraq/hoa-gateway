@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="54" viewBox="0 0 128 54">
+  <defs>
+    <path id="guard" d="M0 6h128M0 8h128M0 46h128M0 48h128"/>
+    <path id="sprig" d="M0 0h7l3-3h5l3 3-3 3h-5L7 0m10 0 4-5 5-1-1 5-4 3 4 3 1 5-5-1-4-5"/>
+    <path id="tick" d="M0 0l2-2 2 2-2 2z"/>
+    <pattern id="guard-row" width="8" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 3h2l2-2 2 2h2L6 4 4 6 2 4z" fill="#a68a54"/>
+    </pattern>
+  </defs>
+  <path fill="#350000" d="M0 0h128v54H0z"/>
+  <path fill="#550000" d="M0 9h128v36H0z"/>
+  <path fill="url(#guard-row)" d="M0 0h128v6H0zM0 48h128v6H0z"/>
+  <use href="#guard" fill="none" stroke="#a68a54" stroke-width=".65"/>
+  <path d="M0 27 12 15h7l7-5 8 5h8l10 7h24l10-7h8l8-5 7 5h7l12 12-12 12h-7l-7 5-8-5h-8l-10-7H52l-10 7h-8l-8 5-7-5h-7z" fill="#350000" stroke="#dbc697" stroke-width=".85"/>
+  <path d="m38 27-8-5h-4l-3-4-4 4h-4l-5 5 5 5h4l4 4 3-4h4zm52 0 8-5h4l3-4 4 4h4l5 5-5 5h-4l-4 4-3-4h-4z" fill="#62664c" stroke="#a68a54" stroke-width=".8"/>
+  <path d="M48 27h6l4-5h3l3-6 3 6h3l4 5h6-6l-4 5h-3l-3 6-3-6h-3l-4-5z" fill="#a68a54" stroke="#dbc697" stroke-width=".6"/>
+  <path d="m64 22 5 5-5 5-5-5z" fill="#550000"/>
+  <g fill="none" stroke="#dbc697" stroke-width=".7" stroke-linejoin="round">
+    <use href="#sprig" transform="translate(12 27) scale(.94)"/>
+    <use href="#sprig" transform="translate(116 27) scale(-.94 .94)"/>
+    <path d="M44 12h5l6 5h3m12 0h3l6-5h5M44 42h5l6-5h3m12 0h3l6 5h5M0 17l5-5h6m106 0h6l5 5M0 37l5 5h6m106 0h6l5-5"/>
+  </g>
+  <g fill="#dbc697">
+    <use href="#tick" x="3" y="27"/>
+    <use href="#tick" x="121" y="27"/>
+    <use href="#tick" x="62" y="27"/>
+    <use href="#tick" x="62" y="12"/>
+    <use href="#tick" x="62" y="42"/>
+  </g>
+</svg>

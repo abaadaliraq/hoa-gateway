@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <path id="outline" d="M80 6 93 21l14-2 7 10 14 3 3 14 10 7-2 14 15 13-15 13 2 14-10 7-3 14-14 3-7 10-14-2-13 15-13-15-14 2-7-10-14-3-3-14-10-7 2-14L6 80l15-13-2-14 10-7 3-14 14-3 7-10 14 2z"/>
+    <path id="tendril" d="M80 18 89 30l-2 8-7 9-7-9-2-8 9-12zm0 8v15m-5-8 5 4 5-4"/>
+    <path id="leaf" d="M42 34l9-1 9 5 7 9-2 6-6 2-11-5-6-8zm6 5 14 10m-6-9 1 6-5 1"/>
+    <path id="chip" d="m56 25 4 3-3 4-4-3z"/>
+  </defs>
+  <use href="#outline" fill="none" stroke="#a68a54" stroke-width=".8"/>
+  <use href="#outline" transform="translate(4.8 4.8) scale(.94)" fill="#550000" stroke="#350000" stroke-width="1"/>
+  <use href="#outline" transform="translate(10.4 10.4) scale(.87)" fill="#350000" stroke="#dbc697" stroke-width=".8"/>
+  <g fill="#62664c" stroke="#dbc697" stroke-width=".9" stroke-linejoin="round">
+    <use href="#tendril"/>
+    <use href="#tendril" transform="rotate(90 80 80)"/>
+    <use href="#tendril" transform="rotate(180 80 80)"/>
+    <use href="#tendril" transform="rotate(270 80 80)"/>
+  </g>
+  <g fill="#550000" stroke="#dbc697" stroke-width=".9" stroke-linejoin="round">
+    <use href="#leaf"/>
+    <use href="#leaf" transform="rotate(90 80 80)"/>
+    <use href="#leaf" transform="rotate(180 80 80)"/>
+    <use href="#leaf" transform="rotate(270 80 80)"/>
+    <use href="#leaf" transform="translate(160) scale(-1 1)"/>
+    <use href="#leaf" transform="rotate(90 80 80) translate(160) scale(-1 1)"/>
+    <use href="#leaf" transform="rotate(180 80 80) translate(160) scale(-1 1)"/>
+    <use href="#leaf" transform="rotate(270 80 80) translate(160) scale(-1 1)"/>
+  </g>
+  <g fill="#a68a54">
+    <use href="#chip"/>
+    <use href="#chip" transform="rotate(90 80 80)"/>
+    <use href="#chip" transform="rotate(180 80 80)"/>
+    <use href="#chip" transform="rotate(270 80 80)"/>
+    <use href="#chip" transform="translate(160) scale(-1 1)"/>
+    <use href="#chip" transform="rotate(90 80 80) translate(160) scale(-1 1)"/>
+    <use href="#chip" transform="rotate(180 80 80) translate(160) scale(-1 1)"/>
+    <use href="#chip" transform="rotate(270 80 80) translate(160) scale(-1 1)"/>
+  </g>
+  <path d="m80 45 9 9h13l4 4v13l9 9-9 9v13l-4 4H89l-9 9-9-9H58l-4-4V89l-9-9 9-9V58l4-4h13z" fill="#f1e8d7" stroke="#a68a54" stroke-width="1.2"/>
+  <path d="m80 50 8 8h13l1 1v13l8 8-8 8v13l-1 1H88l-8 8-8-8H59l-1-1V88l-8-8 8-8V59l1-1h13z" fill="none" stroke="#a68a54" stroke-width=".65"/>
+</svg>
